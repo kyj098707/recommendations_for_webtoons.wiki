@@ -12,6 +12,10 @@
 
 *style?
 
+# HTML/CSS/JS
+
+# django template
+
 
 # 관련 참고자료 및 팁 정리
 ## django 공식문서
