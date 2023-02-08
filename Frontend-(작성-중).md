@@ -19,4 +19,7 @@
 
 관련 참고자료 및 팁 정리
 --
+* https://docs.djangoproject.com/en/4.1/topics/templates/
+
+django 공식문서 template 항목.
 
