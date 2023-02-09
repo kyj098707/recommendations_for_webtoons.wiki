@@ -15,3 +15,8 @@ GIT 프로젝트 폴더 기준으로 터미널이 열렸을 때는 전체 코드
 - <<python.exe 절대경로>> manage.py migrate
 - <<python.exe 절대경로>> manage.py runserver
 
+<br>
+
+******
+콘솔에 순차적으로 한 줄씩 입력하시면 됩니다.
+
